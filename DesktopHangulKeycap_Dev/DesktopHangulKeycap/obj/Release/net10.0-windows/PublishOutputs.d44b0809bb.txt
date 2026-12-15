@@ -1,0 +1,6 @@
+C:\Users\Hilln\AllDoc\02_Projects\個人開発\韓国語キーボードアプリケーション\韓国語キーボード.exe
+C:\Users\Hilln\AllDoc\02_Projects\個人開発\韓国語キーボードアプリケーション\韓国語キーボード.dll
+C:\Users\Hilln\AllDoc\02_Projects\個人開発\韓国語キーボードアプリケーション\韓国語キーボード.deps.json
+C:\Users\Hilln\AllDoc\02_Projects\個人開発\韓国語キーボードアプリケーション\韓国語キーボード.runtimeconfig.json
+C:\Users\Hilln\AllDoc\02_Projects\個人開発\韓国語キーボードアプリケーション\韓国語キーボード.pdb
+C:\Users\Hilln\AllDoc\02_Projects\個人開発\韓国語キーボードアプリケーション\Hardcodet.NotifyIcon.Wpf.dll

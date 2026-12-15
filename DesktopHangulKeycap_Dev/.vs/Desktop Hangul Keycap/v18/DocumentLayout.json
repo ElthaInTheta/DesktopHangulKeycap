@@ -1,0 +1,81 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Hilln\\AllDoc\\02_Projects\\\u500B\u4EBA\u958B\u767A\\\u97D3\u56FD\u8A9E\u30AD\u30FC\u30DC\u30FC\u30C9\u958B\u767A\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Hilln\\AllDoc\\02_Projects\\\u500B\u4EBA\u958B\u767A\\\u97D3\u56FD\u8A9E\u30AD\u30FC\u30DC\u30FC\u30C9\u30A2\u30D7\u30EA\\\u97D3\u56FD\u8A9E\u30AD\u30FC\u30DC\u30FC\u30C9\\MainWindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Hilln\\AllDoc\\02_Projects\\\u500B\u4EBA\u958B\u767A\\\u97D3\u56FD\u8A9E\u30AD\u30FC\u30DC\u30FC\u30C9\u30A2\u30D7\u30EA\\\u97D3\u56FD\u8A9E\u30AD\u30FC\u30DC\u30FC\u30C9\\MainWindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Hilln\\AllDoc\\02_Projects\\\u500B\u4EBA\u958B\u767A\\\u97D3\u56FD\u8A9E\u30AD\u30FC\u30DC\u30FC\u30C9\u30A2\u30D7\u30EA\\\u97D3\u56FD\u8A9E\u30AD\u30FC\u30DC\u30FC\u30C9\\AssemblyInfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Hilln\\AllDoc\\02_Projects\\\u500B\u4EBA\u958B\u767A\\\u97D3\u56FD\u8A9E\u30AD\u30FC\u30DC\u30FC\u30C9\u30A2\u30D7\u30EA\\\u97D3\u56FD\u8A9E\u30AD\u30FC\u30DC\u30FC\u30C9\\App.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Hilln\\AllDoc\\02_Projects\\\u500B\u4EBA\u958B\u767A\\\u97D3\u56FD\u8A9E\u30AD\u30FC\u30DC\u30FC\u30C9\u30A2\u30D7\u30EA\\\u97D3\u56FD\u8A9E\u30AD\u30FC\u30DC\u30FC\u30C9\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "..\\\u97D3\u56FD\u8A9E\u30AD\u30FC\u30DC\u30FC\u30C9\u30A2\u30D7\u30EA\\\u97D3\u56FD\u8A9E\u30AD\u30FC\u30DC\u30FC\u30C9\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Hilln\\AllDoc\\02_Projects\\\u500B\u4EBA\u958B\u767A\\\u97D3\u56FD\u8A9E\u30AD\u30FC\u30DC\u30FC\u30C9\u30A2\u30D7\u30EA\\\u97D3\u56FD\u8A9E\u30AD\u30FC\u30DC\u30FC\u30C9\\MainWindow.xaml.cs",
+              "RelativeToolTip": "..\\\u97D3\u56FD\u8A9E\u30AD\u30FC\u30DC\u30FC\u30C9\u30A2\u30D7\u30EA\\\u97D3\u56FD\u8A9E\u30AD\u30FC\u30DC\u30FC\u30C9\\MainWindow.xaml.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T07:50:31.756Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Hilln\\AllDoc\\02_Projects\\\u500B\u4EBA\u958B\u767A\\\u97D3\u56FD\u8A9E\u30AD\u30FC\u30DC\u30FC\u30C9\u30A2\u30D7\u30EA\\\u97D3\u56FD\u8A9E\u30AD\u30FC\u30DC\u30FC\u30C9\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "..\\\u97D3\u56FD\u8A9E\u30AD\u30FC\u30DC\u30FC\u30C9\u30A2\u30D7\u30EA\\\u97D3\u56FD\u8A9E\u30AD\u30FC\u30DC\u30FC\u30C9\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\Hilln\\AllDoc\\02_Projects\\\u500B\u4EBA\u958B\u767A\\\u97D3\u56FD\u8A9E\u30AD\u30FC\u30DC\u30FC\u30C9\u30A2\u30D7\u30EA\\\u97D3\u56FD\u8A9E\u30AD\u30FC\u30DC\u30FC\u30C9\\MainWindow.xaml",
+              "RelativeToolTip": "..\\\u97D3\u56FD\u8A9E\u30AD\u30FC\u30DC\u30FC\u30C9\u30A2\u30D7\u30EA\\\u97D3\u56FD\u8A9E\u30AD\u30FC\u30DC\u30FC\u30C9\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-07T06:56:37.9Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\Hilln\\AllDoc\\02_Projects\\\u500B\u4EBA\u958B\u767A\\\u97D3\u56FD\u8A9E\u30AD\u30FC\u30DC\u30FC\u30C9\u30A2\u30D7\u30EA\\\u97D3\u56FD\u8A9E\u30AD\u30FC\u30DC\u30FC\u30C9\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "..\\\u97D3\u56FD\u8A9E\u30AD\u30FC\u30DC\u30FC\u30C9\u30A2\u30D7\u30EA\\\u97D3\u56FD\u8A9E\u30AD\u30FC\u30DC\u30FC\u30C9\\AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\Hilln\\AllDoc\\02_Projects\\\u500B\u4EBA\u958B\u767A\\\u97D3\u56FD\u8A9E\u30AD\u30FC\u30DC\u30FC\u30C9\u30A2\u30D7\u30EA\\\u97D3\u56FD\u8A9E\u30AD\u30FC\u30DC\u30FC\u30C9\\AssemblyInfo.cs",
+              "RelativeToolTip": "..\\\u97D3\u56FD\u8A9E\u30AD\u30FC\u30DC\u30FC\u30C9\u30A2\u30D7\u30EA\\\u97D3\u56FD\u8A9E\u30AD\u30FC\u30DC\u30FC\u30C9\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-07T07:39:28.54Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\Hilln\\AllDoc\\02_Projects\\\u500B\u4EBA\u958B\u767A\\\u97D3\u56FD\u8A9E\u30AD\u30FC\u30DC\u30FC\u30C9\u30A2\u30D7\u30EA\\\u97D3\u56FD\u8A9E\u30AD\u30FC\u30DC\u30FC\u30C9\\App.xaml",
+              "RelativeDocumentMoniker": "..\\\u97D3\u56FD\u8A9E\u30AD\u30FC\u30DC\u30FC\u30C9\u30A2\u30D7\u30EA\\\u97D3\u56FD\u8A9E\u30AD\u30FC\u30DC\u30FC\u30C9\\App.xaml",
+              "ToolTip": "C:\\Users\\Hilln\\AllDoc\\02_Projects\\\u500B\u4EBA\u958B\u767A\\\u97D3\u56FD\u8A9E\u30AD\u30FC\u30DC\u30FC\u30C9\u30A2\u30D7\u30EA\\\u97D3\u56FD\u8A9E\u30AD\u30FC\u30DC\u30FC\u30C9\\App.xaml",
+              "RelativeToolTip": "..\\\u97D3\u56FD\u8A9E\u30AD\u30FC\u30DC\u30FC\u30C9\u30A2\u30D7\u30EA\\\u97D3\u56FD\u8A9E\u30AD\u30FC\u30DC\u30FC\u30C9\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-07T07:39:26.509Z",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

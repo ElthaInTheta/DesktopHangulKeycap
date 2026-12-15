@@ -1,0 +1,138 @@
+﻿<Window x:Class="KoreanKeyboardMonitor.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Desktop Hangul Keycap"
+        Width="620"
+        Height="280"
+        WindowStartupLocation="CenterScreen"
+        MouseLeftButtonDown="Window_MouseLeftButtonDown"
+        AllowsTransparency="True"
+        xmlns:tb="http://www.hardcodet.net/taskbar"
+        WindowStyle="None"
+        ResizeMode="CanResize"
+        Background="#20242C"
+        Topmost="True"
+        ShowInTaskbar="False"
+        ShowActivated="False">
+
+    <Window.Resources>
+        <Style x:Key="KeyStyle" TargetType="Button">
+            <Setter Property="Margin" Value="2"/>
+            <Setter Property="Background" Value="#343B48"/>
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="FontSize" Value="17"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+            <Setter Property="BorderThickness" Value="0"/>
+        </Style>
+    </Window.Resources>
+
+    <Grid x:Name="KeyboardGrid" Margin="12">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0"
+            Orientation="Horizontal"
+            Margin="2,0,2,8">
+
+            <!-- 透明度 -->
+            <TextBlock Text="透明度"
+               Foreground="White"
+               VerticalAlignment="Center"
+               Margin="0,0,10,0"/>
+
+            <Slider x:Name="OpacitySlider"
+            Minimum="30"
+            Maximum="100"
+            Value="100"
+            Width="120"
+            VerticalAlignment="Center"
+            ValueChanged="OpacitySlider_ValueChanged"/>
+
+            <TextBlock x:Name="OpacityText"
+               Text="100%"
+               Foreground="White"
+               VerticalAlignment="Center"
+               Margin="8,0,0,0"
+               Width="40"/>
+
+            <!-- サイズ -->
+            <TextBlock Text="サイズ"
+               Foreground="White"
+               VerticalAlignment="Center"
+               Margin="15,0,10,0"/>
+
+            <Slider x:Name="SizeSlider"
+            Minimum="400"
+            Maximum="900"
+            Value="620"
+            Width="120"
+            VerticalAlignment="Center"
+            ValueChanged="SizeSlider_ValueChanged"/>
+
+            <TextBlock x:Name="SizeText"
+               Text="620px"
+               Foreground="White"
+               VerticalAlignment="Center"
+               Margin="8,0,0,0"
+               Width="55"/>
+        </StackPanel>
+
+        <UniformGrid Grid.Row="1" Rows="1" Columns="10">
+            <Button x:Name="KeyQ" Content="Q&#x0a;ㅂ" Style="{StaticResource KeyStyle}"/>
+            <Button x:Name="KeyW" Content="W&#x0a;ㅈ" Style="{StaticResource KeyStyle}"/>
+            <Button x:Name="KeyE" Content="E&#x0a;ㄷ" Style="{StaticResource KeyStyle}"/>
+            <Button x:Name="KeyR" Content="R&#x0a;ㄱ" Style="{StaticResource KeyStyle}"/>
+            <Button x:Name="KeyT" Content="T&#x0a;ㅅ" Style="{StaticResource KeyStyle}"/>
+            <Button x:Name="KeyY" Content="Y&#x0a;ㅛ" Style="{StaticResource KeyStyle}"/>
+            <Button x:Name="KeyU" Content="U&#x0a;ㅕ" Style="{StaticResource KeyStyle}"/>
+            <Button x:Name="KeyI" Content="I&#x0a;ㅑ" Style="{StaticResource KeyStyle}"/>
+            <Button x:Name="KeyO" Content="O&#x0a;ㅐ" Style="{StaticResource KeyStyle}"/>
+            <Button x:Name="KeyP" Content="P&#x0a;ㅔ" Style="{StaticResource KeyStyle}"/>
+        </UniformGrid>
+
+        <UniformGrid Grid.Row="2" Rows="1" Columns="9" Margin="15,3,15,3">
+            <Button x:Name="KeyA" Content="A&#x0a;ㅁ" Style="{StaticResource KeyStyle}"/>
+            <Button x:Name="KeyS" Content="S&#x0a;ㄴ" Style="{StaticResource KeyStyle}"/>
+            <Button x:Name="KeyD" Content="D&#x0a;ㅇ" Style="{StaticResource KeyStyle}"/>
+            <Button x:Name="KeyF" Content="F&#x0a;ㄹ" Style="{StaticResource KeyStyle}"/>
+            <Button x:Name="KeyG" Content="G&#x0a;ㅎ" Style="{StaticResource KeyStyle}"/>
+            <Button x:Name="KeyH" Content="H&#x0a;ㅗ" Style="{StaticResource KeyStyle}"/>
+            <Button x:Name="KeyJ" Content="J&#x0a;ㅓ" Style="{StaticResource KeyStyle}"/>
+            <Button x:Name="KeyK" Content="K&#x0a;ㅏ" Style="{StaticResource KeyStyle}"/>
+            <Button x:Name="KeyL" Content="L&#x0a;ㅣ" Style="{StaticResource KeyStyle}"/>
+        </UniformGrid>
+
+        <UniformGrid Grid.Row="3" Rows="1" Columns="7" Margin="40,3,40,3">
+            <Button x:Name="KeyZ" Content="Z&#x0a;ㅋ" Style="{StaticResource KeyStyle}"/>
+            <Button x:Name="KeyX" Content="X&#x0a;ㅌ" Style="{StaticResource KeyStyle}"/>
+            <Button x:Name="KeyC" Content="C&#x0a;ㅊ" Style="{StaticResource KeyStyle}"/>
+            <Button x:Name="KeyV" Content="V&#x0a;ㅍ" Style="{StaticResource KeyStyle}"/>
+            <Button x:Name="KeyB" Content="B&#x0a;ㅠ" Style="{StaticResource KeyStyle}"/>
+            <Button x:Name="KeyN" Content="N&#x0a;ㅜ" Style="{StaticResource KeyStyle}"/>
+            <Button x:Name="KeyM" Content="M&#x0a;ㅡ" Style="{StaticResource KeyStyle}"/>
+        </UniformGrid>
+        <tb:TaskbarIcon x:Name="NotifyIcon"
+                Visibility="Visible"
+                IconSource="/icon.ico"
+                ToolTipText="Desktop Hangul Keycap"
+                TrayMouseDoubleClick="NotifyIcon_TrayMouseDoubleClick">
+
+            <tb:TaskbarIcon.ContextMenu>
+                <ContextMenu>
+                    <MenuItem Header="ウィンドウを表示"
+                      Click="ShowMenuItem_Click"/>
+                    <MenuItem Header="ウィンドウを非表示"
+                      Click="HideMenuItem_Click"/>
+                    <Separator/>
+                    <MenuItem Header="終了"
+                      Click="ExitMenuItem_Click"/>
+                </ContextMenu>
+            </tb:TaskbarIcon.ContextMenu>
+
+        </tb:TaskbarIcon>
+    </Grid>
+</Window>

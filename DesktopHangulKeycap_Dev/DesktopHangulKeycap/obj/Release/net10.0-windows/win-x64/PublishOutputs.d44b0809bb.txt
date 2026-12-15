@@ -1,0 +1,7 @@
+C:\Users\Hilln\AllDoc\02_Projects\個人開発\韓国語キーボードアプリケーション\DesktopHangulKeycap.pdb
+C:\Users\Hilln\AllDoc\02_Projects\個人開発\韓国語キーボードアプリケーション\D3DCompiler_47_cor3.dll
+C:\Users\Hilln\AllDoc\02_Projects\個人開発\韓国語キーボードアプリケーション\PenImc_cor3.dll
+C:\Users\Hilln\AllDoc\02_Projects\個人開発\韓国語キーボードアプリケーション\PresentationNative_cor3.dll
+C:\Users\Hilln\AllDoc\02_Projects\個人開発\韓国語キーボードアプリケーション\vcruntime140_cor3.dll
+C:\Users\Hilln\AllDoc\02_Projects\個人開発\韓国語キーボードアプリケーション\wpfgfx_cor3.dll
+C:\Users\Hilln\AllDoc\02_Projects\個人開発\韓国語キーボードアプリケーション\DesktopHangulKeycap.exe
